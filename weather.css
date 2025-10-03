@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: white;
+    font-family: Merriweather;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    background-color: #2772a0;
+    background-image: linear-gradient(165deg,#2772a0,#ccddea,black);    
+}
+
+.container{
+    border: 2px solid black;
+    height: 75vh;
+    width: 60%;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    background-image: linear-gradient(165deg,#1c92d2, #6cb1da, #d1ecff);
+}
+
+.searchbox{
+    display: flex;
+    /* margin-top: 2%; */
+    /* justify-content: center; */
+    align-items: center;
+    height: 15%;
+    width: 100%;
+    border-radius: 20px;
+    /* border: 1px solid black; */
+}
+
+.searchbox input{
+    margin-left: 20%;
+    width: 50%;
+    height: 45px;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(7, 32, 50);
+    font-size: x-large;
+}
+
+.searchbox button{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 50%;
+    background-color: whitesmoke;
+    margin-left: 5%;
+}
+
+.searchbox button img{
+    height: 25px;
+    width: 25px;
+}
+
+.initialmsg{
+    display: block;
+    font-size: xx-large;
+    text-align: center;
+}
+
+.result{
+    display: none;
+    justify-content: space-around;
+    align-items: center;
+    height: 80%;
+    flex-direction: column;
+    width: 100%;
+    /* border: 1px solid black; */
+    border-radius: 20px;
+}
+
+.weather{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    
+    /* border: 1px solid black; */
+}
+
+.weather .icon{
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100%;
+}
+
+.weather img{
+    height: 200px;
+    width: 200px;
+}
+
+.weather .icon span{
+    font-size: 30px;
+}
+
+.weather .cityname{
+    /* border: 1px solid black; */
+    /* height: 100%; */
+    font-size: xxx-large;
+    transform: translateX(-50px);
+
+}
+
+.remaing-info{
+    width: 100%;
+    /* border: 1px solid black; */
+    height: 30%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.temp{
+    /* border: 1px solid black;    */
+    width: fit-content;
+    margin-left: 2; 
+    /* transform: translateX(25px); */
+    /* margin-bottom: 3%; */
+    
+}
+
+.temp .current img{
+    height: 100px;
+    width: 100px;
+    text-align: left;
+}
+
+.temp .current{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid black; */
+    text-align: left;
+}
+
+.temp .current span{
+    font-size: 25px;
+    margin-top: 45%;
+    margin-left: -15%;
+}
+
+.temp .hi-low{
+    width: 100%;
+    padding: 2%;
+    /* border: 1px solid black; */
+    font-size: large;
+    text-align: center;
+}
+
+.windspeed{
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+    /* transform: translateX(45px); */
+    /* border: 1px solid black; */
+    /* margin-bottom: 3%; */
+}
+
+.windspeed img{
+    height: 150px;
+    width: 150px;
+}
+
+.windspeed .value{
+    font-size: large;
+    /* width: 80px; */
+    /* margin-top: 35%; */
+}
+
+.windspeed .name{
+    font-size: large;
+    transform: translate(-50px, 55px);
+}
+
+.humidity{
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+    /* border: 1px solid black; */
+    /* margin-bottom: 3%; */
+    width: fit-content;
+    /* transform: translateX(45px); */
+}
+
+.humidity img{
+    height: 120px;
+    width: 120px;
+}
+
+.humidity .value{
+    font-size: xx-large;
+    /* margin-top: 35%; */
+}
+
+.humidity .name{
+    font-size: x-large;
+    transform: translate(-75px, 45px);
+}
+
+.coords{
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+    /* border: 1px solid black; */
+    flex-direction: column;
+    margin-bottom: 3%;
+    transform: translateX(-25px);
+    width: 100%;
+    /* height: 500px; */
+}
+
+.coords img{
+    height: 100px;
+    width: 90px;
+}
+
+.coords .lat,.coords .lon{
+    font-size:medium;
+    /* mar; */
+}

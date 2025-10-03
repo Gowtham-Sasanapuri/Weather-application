@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <link rel="stylesheet" href="./weather.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="searchbox">
+            <input type="text" class="search" placeholder="Search for a city..." name="search">
+            <button class="search-btn"><img src="../music player/icons8-search.svg" alt=""></button>
+        </div>
+        <div class="initialmsg">Enter the City Name for which you want to know the Weather Condition</div>
+        <div class="result">
+            <div class="weather">
+                <div class="icon">
+                    <img src="./clear weather.png" alt="">
+                    <span>Clear</span>
+                </div>
+                <div class="cityname">Srikakulam</div>
+            </div>
+            <div class="remaing-info">
+                <div class="temp">
+                    <div class="current">
+                        <img src="./temperature photo.png" alt="">
+                        <span>25°C</span>
+                    </div>
+                    <div class="hi-low">hi:25°C | low:20°C</div>
+                </div>
+                <div class="windspeed">
+                    <img src="./windy.png" alt="">
+                    <span class="value">5 m/s</span>
+                    <span class="name">Wind Speed</span>
+                </div>
+                <div class="humidity">
+                    <img src="./humidity.png" alt="">
+                    <span class="value">50%</span>
+                    <span class="name">Humidity</span>
+                </div>
+                <div class="coords">
+                    <div class="img"><img src="./location.png" alt=""></div>
+                    <div class="lat">Lat:18.2966 °N</div>
+                    <div class="lon">Lon:83.8961 °E</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./weather.js"></script>
+</body>
+
+</html>
